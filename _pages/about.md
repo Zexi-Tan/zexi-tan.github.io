@@ -219,7 +219,7 @@ redirect_from:
 
 Hi! I am Zexi Tan, I have been admitted to the **Direct Ph.D. Program** in the **Department of Computer Science and Engineering** at **Southern University of Science and Technology (SUSTech)** through the Recommended Admission Program, and I am currently working there under the supervision of **[Prof. Xuemeng Song](https://xuemengsong.github.io/)**. I am also a senior undergraduate student majoring in Computer Science and Technology at **Guangdong University of Technology (GDUT)**, where I am a member of the prestigious **Fuxi Honors Class** and fortunately advised by **[Prof. Yiqun Zhang](https://yqzhang-zz.github.io/zh/)**.
 
-My research primarily focuses on **time series analysis**, **generative recommendation**, and **unsupervised representation learning**. I am particularly passionate about designing robust, interpretable frameworks to extract meaningful representations from noisy, redundant, and dynamic multivariate time series data. To date, I have authored or co-authored **13 papers** with over **200 citations** on Google Scholar. My work has been accepted by top-tier conferences and journals, including **SIGKDD**, **AAAI**, **BIBM**, **ICDM**, **PRICAI**, **IoTJ**, **TNNLS**, and **Neurocomputing**. In addition to my research publications, I serve as an **IEEE BIBM/PRICAI PC member**, the **rank-1 host** of a national-level undergraduate innovation training project, and a **global Tencent campus ambassador**. I was also named a **Star of Scientific and Technological Innovation** at GDUT.
+My research primarily focuses on **time series analysis**, **generative recommendation**, and **unsupervised representation learning**. I am particularly passionate about designing robust, interpretable frameworks to extract meaningful representations from noisy, redundant, and dynamic multivariate time series data. To date, I have authored or co-authored **13 papers** with over **220 citations** on Google Scholar. My work has been accepted by top-tier conferences and journals, including **SIGKDD**, **AAAI**, **BIBM**, **ICDM**, **PRICAI**, **IoTJ**, **TNNLS**, and **Neurocomputing**. In addition to my research publications, I serve as an **IEEE BIBM/PRICAI PC member**, the **rank-1 host** of a national-level undergraduate innovation training project, and a **global Tencent campus ambassador**. I was also named a **Star of Scientific and Technological Innovation** at GDUT.
 
 
 <h2 id="education"><i class="fas fa-user-graduate"></i> Education</h2>
@@ -279,6 +279,7 @@ My research primarily focuses on **time series analysis**, **generative recommen
 
   <div style="max-height: 260px; overflow-y: auto; padding-right: 12px;">
     <ul style="margin: 0; padding-left: 22px; line-height: 1.8;">
+      <li><strong>2026/12</strong>: I serve as a Reviewer for <strong>TMM</strong>.</li>
       <li><strong>2026/11</strong>: Our team was awarded a <strong>key project</strong> under the Guangdong S&T Innovation Strategy Fund.</li>
       <li><strong>2026/11</strong>: I was named a <strong>Star of Scientific and Technological Innovation</strong> at GDUT.</li>
       <li><strong>2026/09</strong>: One paper was accepted by <strong>IEEE ICDM 2026</strong>.</li>
@@ -584,6 +585,7 @@ Representative outcomes include publications in **IEEE Internet of Things Journa
 - Global Tencent Campus Ambassador, 2026
 - Program Committee member, *IEEE International Conference on Bioinformatics and Biomedicine*, 2026
 - Program Committee member, *Pacific Rim International Conference on Artificial Intelligence*, 2026
+- Reviewer, *IEEE Transactions on Multimedia*
 - Reviewer, *IEEE Transactions on Emerging Topics in Computational Intelligence*
 - Reviewer, *The Journal of Supercomputing*
 - Reviewer, *IEEE International Conference on Bioinformatics and Biomedicine*, 2024 & 2025

@@ -27,6 +27,12 @@ redirect_from:
   }
 }
 
+<style>
+  .page__content p {
+    text-align: justify;
+  }
+</style>
+
 .pub-card {
   width: 100%;
   display: grid;
